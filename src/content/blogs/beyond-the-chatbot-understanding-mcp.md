@@ -1,9 +1,9 @@
 ---
-title: Beyond the Chatbot: What Changes When AI Gets Connected?
+title: "Beyond the Chatbot: What Changes When AI Gets Connected?"
 author: Shajani Kathiravan
 date: 2026-12-12
 category: AI & Data
-excerpt: AI can answer questions, but what changes when it can use external tools? Explore AI with and without MCP through a practical GitHub example.
+excerpt: "AI can answer questions, but what changes when it can use external tools? Explore AI with and without MCP through a practical GitHub example."
 authorLink: https://www.linkedin.com/in/shajani-kathiravan/
 readTime: 7 min
 ---
